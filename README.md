@@ -8,11 +8,11 @@ Entry for [make.fun's news-image-20261127 competition](https://make.fun/bounty/n
 
 ## What it is
 
-A 1024×1024 newspaper front page, **THE WORLD IN ONE DAY — Friday 27 November 2026**, with 36 stories — every one of which happened, or was first reported, on 27 November 2026:
+A 1024×1024 newspaper front page, **THE WORLD IN ONE DAY — Friday 27 November 2026**, with 42 stories — every one of which happened, or was first reported, on 27 November 2026:
 
 - **3 leads:** Iranian drone strike on Kuwait kills two Italian workers · UK net migration lowest since 1997 · Storms ground Thanksgiving travel, Macy's parade postponed
 - **10 pictured stories:** Hamas weighs its Gaza response · Diesel tanker capsizes off Ibiza · Gukesh–Sindarov Game 3 draw · Musk's SpaceX shares promise · India's PMLA bench ruling · Rs 11,000 crore equipment scheme · Trump vs the 4.3% GDP figures · Depardieu to stand trial · Ebola passes 12,000 cases · Belgium's satellite factory
-- **23 more in ALSO ON FRIDAY**, a world map with numbered pins 1–13, a **THE DAY IN UTC** timeline, and a **DATE CHECK** box listing the 26 November stories that were checked and left out (US tariffs, Macy's postponement announcement, the 26/11 anniversary, Cairo tanker fire, Kyiv strike, Bangkok refinery fire).
+- **29 more in ALSO ON FRIDAY**, a full-width world map with numbered pins 1–13 and place labels, a **THE DAY IN UTC** timeline, and a **DATE CHECK** box listing the 26 November stories that were checked and left out (US tariffs, Macy's postponement announcement, the 26/11 anniversary, Cairo tanker fire, Kyiv strike, Bangkok refinery fire, West Java mine flood, the 12,021 Ebola figure, the Bank of Korea hike).
 
 ## How it runs
 
