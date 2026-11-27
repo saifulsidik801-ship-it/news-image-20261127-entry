@@ -716,7 +716,7 @@ ALSO = [
     (15, "ASIA-PACIFIC", "Flinders Island fire burns 15,300 ha, homes lost", "AAP", "FIRE"),
     (16, "ASIA-PACIFIC", "Indonesia M4.6 quake off Tobelo, no damage", "USGS", "QUAKE"),
     (17, "ASIA-PACIFIC", "Thailand floods: 650,000 households await relief", "Bangkok Post", "FLOODS"),
-    (18, "ASIA-PACIFIC", "Consumer NZ: two in three Black Friday deals genuine", "Consumer NZ", "RETAIL"),
+    (18, "ASIA-PACIFIC", "Consumer NZ: most Black Friday deals genuine", "Consumer NZ", "RETAIL"),
     (19, "ASIA-PACIFIC", "Thailand, Myanmar unveil three-year river plan", "The Nation", "ENVIRONMENT"),
     (20, "ASIA-PACIFIC", "Brands shift $254m orders Bangladesh to India", "Reuters", "TRADE"),
     (21, "ASIA-PACIFIC", "West Java mine: 13 bodies identified, returned", "CNN Indonesia", "DISASTER"),
