@@ -8,11 +8,11 @@ Entry for [make.fun's news-image-20261127 competition](https://make.fun/bounty/n
 
 ## What it is
 
-A 1024×1024 newspaper front page, **THE WORLD IN ONE DAY — Friday 27 November 2026**, with 42 stories — every one of which happened, or was first reported, on 27 November 2026:
+A 1024×1024 newspaper front page, **THE WORLD IN ONE DAY — Friday 27 November 2026**, with 23 stories — every one of which happened, or was first reported, on 27 November 2026 (verified per story from a primary source; see `AUDIT-v5.md`):
 
-- **3 leads:** Iranian drone strike on Kuwait kills two Italian workers · UK net migration lowest since 1997 · Storms ground Thanksgiving travel, Macy's parade postponed
-- **10 pictured stories:** Hamas weighs its Gaza response · Diesel tanker capsizes off Ibiza · Gukesh–Sindarov Game 3 draw · Musk's SpaceX shares promise · India's PMLA bench ruling · Rs 11,000 crore equipment scheme · Trump vs the 4.3% GDP figures · Depardieu to stand trial · Ebola passes 12,000 cases · Belgium's satellite factory
-- **29 more in ALSO ON FRIDAY**, a full-width world map with numbered pins 1–13 and place labels, a **THE DAY IN UTC** timeline, and a **DATE CHECK** box listing the 26 November stories that were checked and left out (US tariffs, Macy's postponement announcement, the 26/11 anniversary, Cairo tanker fire, Kyiv strike, Bangkok refinery fire, West Java mine flood, the 12,021 Ebola figure, the Bank of Korea hike).
+- **3 leads:** Black Friday 2026 is live, AirPods Pro 3 at $149 · UN warns of famine risk in 16 hunger hotspots · Drone violates Latvian airspace, NATO jets scramble
+- **9 pictured stories:** Erdogan completes ratification of the Mecca defence pact · EU summit ends with no deal on budget or Ukraine loan · CPTPP opens talks with UAE, Indonesia, Philippines · France and Bulgaria condemn Marseille fan violence · South Korea repatriates six North Koreans · Jordie Barrett to captain the All Blacks for the first time vs England · NZ final results: coalition holds 65 of 130 seats · Amazon workers strike at 11 German sites · Australia passes its first national gas reservation scheme
+- **11 more in ALSO ON FRIDAY** (Iran Gulf warning, markets, Flinders Island fire, Tobelo quake, Thailand floods, Consumer NZ, Thailand–Myanmar river plan, $254m orders shift, West Java mine identifications, Korea exports, Spain pledges), a **THE DAY IN NUMBERS** panel, a full-world map with numbered pins 1–12 and place labels, a **THE DAY IN UTC** timeline, and a **DATE CHECK** box listing the 26 November stories that were checked and left out.
 
 ## How it runs
 
@@ -27,8 +27,9 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
 ## Files
 
 - `main.py` — the entry program
-- `entry.png` — the front page (1024×1024, 229,867 bytes)
+- `entry.png` — the front page (1024×1024, 229,572 bytes)
 - `draw.py` — the generator that drew `entry.png`
+- `AUDIT-v5.md` — every story in v5 with its primary source and first-report date
 - `LICENSE` — MIT (`SPDX-License-Identifier: MIT`)
 - `.makefun/owner.json` — payout wallet (Akun Utama)
 
