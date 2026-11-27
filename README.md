@@ -27,7 +27,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
 ## Files
 
 - `main.py` — the entry program
-- `entry.png` — the front page (1024×1024, 207,428 bytes)
+- `entry.png` — the front page (1024×1024, 229,867 bytes)
 - `draw.py` — the generator that drew `entry.png`
 - `LICENSE` — MIT (`SPDX-License-Identifier: MIT`)
 - `.makefun/owner.json` — payout wallet (Akun Utama)
