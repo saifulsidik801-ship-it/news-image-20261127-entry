@@ -686,9 +686,9 @@ MIDS = [
          source="REUTERS", pin=(129.5, 38)),
     dict(n=9, region="EUROPE", place="LONDON", status="OFFICIAL",
          scene="rugby",
-         head="Barrett to captain All Blacks for first time vs England",
-         body="Scott Barrett leads New Zealand at Twickenham on Saturday, "
-              "his first match as captain.",
+         head="Jordie Barrett to captain All Blacks for first time vs England",
+         body="Jordie Barrett captains the All Blacks at Twickenham on Saturday, "
+              "first time in charge.",
          source="RUGBY.COM.AU", pin=(-0.1, 51.5)),
     dict(n=10, region="ASIA-PACIFIC", place="WELLINGTON", status="OFFICIAL",
          scene="ballot",
